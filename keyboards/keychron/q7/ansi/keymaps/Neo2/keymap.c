@@ -43,7 +43,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [WIN_BASE] = LAYOUT_ansi_72(
         KC_ESC,   KC_1,     KC_2,     KC_3,     KC_4,     KC_5,     KC_6,     KC_7,     KC_8,     KC_9,     KC_0,     KC_MINS, KC_EQL,   KC_BSPC,           KC_INS,  RM_NEXT,
         KC_TAB,   KC_X,     KC_V,     KC_L,     KC_C,     KC_W,     KC_K,     KC_H,     KC_G,     KC_F,     KC_Q,     KC_MINS, KC_EQL,   KC_BSLS,           KC_END,  KC_DEL,
-        MO(_FN1_WIN), KC_U, KC_I,     KC_A,     KC_E,     KC_O,     KC_S,     KC_N,     KC_R,     KC_T,     KC_D,     KC_Z,                KC_ENT,            KC_HOME, KC_PGUP,
+        LT(_FN1_WIN, KC_ESC), KC_U, KC_I,     KC_A,     KC_E,     KC_O,     KC_S,     KC_N,     KC_R,     KC_T,     KC_D,     KC_Z,                LT(_FN1_WIN, KC_ENT),            KC_HOME, KC_PGUP,
         KC_LSFT,            KC_LBRC,  KC_SCLN,  KC_QUOT,  KC_P,     KC_Y,     KC_B,     KC_M,     KC_COMM,  KC_DOT,   KC_J,               KC_RSFT,           KC_UP,   KC_PGDN,
         KC_LCTL,  KC_LGUI,  KC_LALT,                                KC_SPC,                                  MO(_FN2), KC_RCTL, KC_RALT,  MO(_FN3), KC_LEFT, KC_DOWN, KC_RGHT
     ),
@@ -68,9 +68,10 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         // Reihe 2: \              /            {            }            *             ?            (            )            -            :            @
         _______, RALT(KC_MINS), LSFT(KC_7),  RALT(KC_7),  RALT(KC_0),  LSFT(KC_RBRC), LSFT(KC_MINS),  LSFT(KC_8),  LSFT(KC_9),  KC_SLSH,     LSFT(KC_DOT), RALT(KC_Q), _______, _______, _______,
         // Reihe 3: #          ~             `             +            %            "            '            ;            ,            .
-        _______,            KC_BSLS, RALT(KC_EQL),  KC_GRV,    KC_EQL,      LSFT(KC_5),  LSFT(KC_2),  LSFT(KC_BSLS), LSFT(KC_COMMA), KC_COMMA, KC_DOT,               _______,           _______, _______,
+        _______,            KC_NUHS, RALT(KC_RBRC), LSFT(KC_EQL), KC_RBRC,     LSFT(KC_5),  LSFT(KC_2),  LSFT(KC_BSLS), LSFT(KC_COMMA), KC_COMMA, KC_DOT,               _______,           _______, _______,
         _______, _______,  _______,                                 _______,                                   _______,  _______,  _______,  _______,  _______, _______, _______
     ),
+
 
     // _FN2: Numpad + Pfeile (Taste rechts neben Space)
     [_FN2] = LAYOUT_ansi_72(
