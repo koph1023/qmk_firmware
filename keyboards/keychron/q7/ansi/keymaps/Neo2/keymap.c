@@ -47,16 +47,15 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_LSFT,            KC_LBRC,  KC_SCLN,  KC_QUOT,  KC_P,     KC_Y,     KC_B,     KC_M,     KC_COMM,  KC_DOT,   KC_J,               KC_RSFT,           KC_UP,   KC_PGDN,
         KC_LCTL,  KC_LGUI,  KC_LALT,                                KC_SPC,                                  MO(_FN2), KC_RCTL, KC_RALT,  MO(_FN3), KC_LEFT, KC_DOWN, KC_RGHT
     ),
-
-    // _FN1: Sonderzeichen-Layer - TRANSLATION FÜR MAC (Deutsches OS)
+// _FN1: Sonderzeichen-Layer - TRANSLATION FÜR MAC (Deutsches OS)
     [_FN1] = LAYOUT_ansi_72(
         _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______,          _______, _______,
         // Reihe 1: …          _             [            ]            ^       !        <       >       =            &            /            _______
         _______, LALT(KC_DOT), LSFT(KC_SLSH), LALT(KC_5), LALT(KC_6), KC_GRV, LSFT(KC_1), NEO_LT, NEO_GT, LSFT(KC_0),  LSFT(KC_6),  LSFT(KC_7),  _______, _______, _______, _______,
         // Reihe 2: \                  /            {            }            * ?            (            )            -            :            @
         _______, LALT(LSFT(KC_7)), LSFT(KC_7),  LALT(KC_8),  LALT(KC_9),  LSFT(KC_RBRC), LSFT(KC_MINS), LSFT(KC_8), LSFT(KC_9),  KC_SLSH,     LSFT(KC_DOT), LALT(KC_L), _______, _______, _______,
-        // Reihe 3: #          ~            `             +            %            "            '            ;            ,            .
-        _______,            KC_BSLS, LALT(KC_N), LSFT(KC_EQL), KC_RBRC,     LSFT(KC_5),  LSFT(KC_2),  LSFT(KC_BSLS), LSFT(KC_COMMA), KC_COMMA, KC_DOT,               _______,           _______, _______,
+        // Reihe 3:             #          $             |             ~            `            +            %            "            '            ;            
+        _______,            KC_BSLS, LSFT(KC_4), LALT(KC_7), LALT(KC_N),  LSFT(KC_EQL) ,   KC_RBRC,     LSFT(KC_5),  LSFT(KC_2),  LSFT(KC_BSLS), LSFT(KC_COMMA),_______,           _______, _______,
         _______, _______,  _______,                                _______,                                   _______,  _______,  _______,  _______,  _______, _______, _______
     ),
 
@@ -67,11 +66,10 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         _______, RALT(KC_DOT), LSFT(KC_SLSH), RALT(KC_8), RALT(KC_9), KC_GRV, LSFT(KC_1), NEO_LT, NEO_GT, LSFT(KC_0),  LSFT(KC_6),  LSFT(KC_7),  _______, _______,  _______, _______,
         // Reihe 2: \              /            {            }            *             ?            (            )            -            :            @
         _______, RALT(KC_MINS), LSFT(KC_7),  RALT(KC_7),  RALT(KC_0),  LSFT(KC_RBRC), LSFT(KC_MINS),  LSFT(KC_8),  LSFT(KC_9),  KC_SLSH,     LSFT(KC_DOT), RALT(KC_Q), _______, _______, _______,
-        // Reihe 3: #          ~             `             +            %            "            '            ;            ,            .
-        _______,            KC_NUHS, RALT(KC_RBRC), LSFT(KC_EQL), KC_RBRC,     LSFT(KC_5),  LSFT(KC_2),  LSFT(KC_BSLS), LSFT(KC_COMMA), KC_COMMA, KC_DOT,               _______,           _______, _______,
+        // Reihe 3:         #          $             |                       ~            `            +            %            "            '            ;            
+        _______,            KC_NUHS, LSFT(KC_4), RALT(KC_NONUS_BACKSLASH), RALT(KC_RBRC), LSFT(KC_EQL), KC_RBRC, LSFT(KC_5), LSFT(KC_2), LSFT(KC_BSLS), LSFT(KC_COMMA), _______,  _______, _______,
         _______, _______,  _______,                                 _______,                                   _______,  _______,  _______,  _______,  _______, _______, _______
     ),
-
 
     // _FN2: Numpad + Pfeile (Taste rechts neben Space)
     [_FN2] = LAYOUT_ansi_72(

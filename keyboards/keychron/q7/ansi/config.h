@@ -18,3 +18,12 @@
 
 /* Enable caps-lock LED */
 #define CAPS_LOCK_LED_INDEX 32
+
+// Zeitfenster in Millisekunden für das Antippen (ESC)
+#define TAPPING_TERM 300
+
+// Sobald eine andere Taste gedrückt wird, gilt es sofort als Layer-Shift (kein ESC-Spam)
+#define HOLD_ON_OTHER_KEY_PRESS
+
+// Macht das Timing bei schnellen Tastenkombinationen toleranter
+#define PERMISSIVE_HOLD
